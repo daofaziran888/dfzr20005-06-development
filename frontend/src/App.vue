@@ -6,6 +6,7 @@
         <RouterLink v-for="item in navItems" :key="item.path" :to="item.path" class="nav-item">
           {{ item.label }}
         </RouterLink>
+        <RouterLink to="/organic-audit" class="nav-item">有机外审取证</RouterLink>
       </nav>
     </aside>
     <main class="app-main">
